@@ -1,0 +1,44 @@
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 400px;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin: 20px;
+  color: rgb(62, 143, 62);
+  background-color: #a3eaa3;
+}
+
+#product {
+  margin: 10px;
+  color: #124608;
+  background-color: #cbddc8;
+}
+
+h1 {
+  color: green;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+}
+
+label {
+  background-color: #8cf776;
+}
+
+p {
+  color: #2f6627;
+}
